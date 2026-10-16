@@ -2,8 +2,6 @@
 
 import * as React from "react"
 
-const mono = 'var(--font-geist-mono),ui-monospace,monospace'
-
 /* Shared hook: true when the user asked for reduced motion, so every effect
    here can degrade to a static, non-animated version. */
 function usePrefersReducedMotion() {
@@ -262,56 +260,3 @@ export function MagneticButton({
   )
 }
 
-/* ---------------------------------------------------------------- Marquee */
-
-/**
- * An infinite horizontal band of text. The track holds two identical copies
- * and slides left by exactly half its width, so the loop is seamless. Pauses
- * on hover; frozen (static) under reduced motion.
- */
-export function Marquee({
-  items,
-  dark = false,
-  speed = 30,
-}: {
-  items: string[]
-  dark?: boolean
-  speed?: number
-}) {
-  const reduced = usePrefersReducedMotion()
-  const bg = dark ? "#111" : "#e5484d"
-  const fg = dark ? "#ebebea" : "#111"
-  const seq = [...items, ...items]
-
-  return (
-    <div
-      className="group relative overflow-hidden border-y-2 border-[#111] py-3"
-      style={{ background: bg }}
-      aria-hidden="true"
-    >
-      <div
-        className="mph-marquee flex w-max items-center whitespace-nowrap"
-        style={{
-          animation: reduced ? "none" : `mph-marquee ${speed}s linear infinite`,
-        }}
-      >
-        {seq.map((item, i) => (
-          <span
-            key={i}
-            className="mx-6 text-sm font-black uppercase tracking-[0.2em]"
-            style={{ fontFamily: mono, color: fg }}
-          >
-            {item}
-            <span className="ml-6 text-base" style={{ color: fg }}>
-              ★
-            </span>
-          </span>
-        ))}
-      </div>
-      <style>{`
-        @keyframes mph-marquee { to { transform: translateX(-50%); } }
-        .group:hover .mph-marquee { animation-play-state: paused; }
-      `}</style>
-    </div>
-  )
-}
