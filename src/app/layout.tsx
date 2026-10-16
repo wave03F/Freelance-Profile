@@ -21,7 +21,7 @@ const archivoBlack = Archivo_Black({
 });
 
 export const metadata: Metadata = {
-  title: "Backend & Cloud Developer — Freelance Portfolio",
+  title: "Freelance jobs",
   description:
     "Freelance Backend & Cloud Developer. REST APIs, databases, AWS cloud. Available for hire — view projects, skills, and experience.",
   keywords: [
