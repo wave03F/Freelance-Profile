@@ -6,9 +6,9 @@
 export const profile = {
   name: "Backend & Cloud Developer",
   headline: ["Building scalable", "backends & cloud"],
-  role: "Computer Engineer | Backend Developer | Cloud & IT Support",
+  role: "Backend Developer — REST APIs, NestJS, TypeScript, PostgreSQL",
   summary:
-    "I design REST APIs, work with databases, and support AWS cloud environments.",
+    "Freelance backend developer focused on REST APIs and maintainable backend systems with NestJS, TypeScript, and PostgreSQL.",
   location: "Bangkok, Thailand",
   email: "honasas1101@gmail.com",
   phone: "091-824-1788",
@@ -252,7 +252,7 @@ export const projects: Project[] = [
   {
     name: "DevFlow",
     tagline:
-      "Event-driven developer productivity platform: an Nx monorepo of 6 NestJS microservices communicating over Kafka behind a single API Gateway, with database-per-service.",
+      "Personal project exploring backend architecture and service separation: an Nx monorepo of 6 NestJS microservices behind one API Gateway, communicating over Kafka with a database per service — built to practice clean module boundaries and event-driven design.",
     bullets: [
       "Architected an Nx monorepo of 9 projects — 6 microservices (gateway, auth, project, pipeline, ai, notification) + 3 shared libraries (@devflow/common, kafka, database).",
       "Built an event-driven backbone with Kafka using an envelope pattern and database-per-service, wiring producers and consumers across 6+ topics.",
@@ -273,7 +273,7 @@ export const projects: Project[] = [
   {
     name: "ORBIT Delivery",
     tagline:
-      "Real-time shipment tracking platform for 3 roles (Customer / Courier / Admin) plus a public tracking page — a NestJS + Next.js monorepo deployed to production on Vercel, Render, and Supabase.",
+      "Personal project: a shipment-tracking platform for three roles (Customer / Courier / Admin) plus a public tracking page. I focused on the NestJS REST API — a modular monolith with Prisma over PostgreSQL, real-time location updates via Socket.IO, and JWT auth with refresh-token rotation.",
     bullets: [
       "Built a NestJS 10 modular monolith of 20 modules (auth, shipments, events, assignments, locations, realtime, notifications, audit, admin, analytics, QR, public tracking, AI, and more) with Prisma over PostgreSQL.",
       "Implemented live tracking with Socket.IO: couriers stream geolocation → persisted → room-based broadcast with a post-commit dispatcher, so customers see shipments move on a Leaflet map.",
@@ -297,7 +297,7 @@ export const projects: Project[] = [
   {
     name: "Condo Finder",
     tagline:
-      "Full-stack condo/real-estate search platform with a deliberately deterministic design (no AI/LLM) — text-matching search and an auditable weighted value score, with spatial search over PostGIS.",
+      "Personal project: a condo/real-estate search platform with a deliberately deterministic design (no AI/LLM). I built the NestJS + Prisma backend and the database design, including spatial search on PostgreSQL + PostGIS (radius and nearest-transit queries) and a transparent, auditable value score.",
     bullets: [
       "Built a NestJS 10 + Prisma backend (49 REST endpoints under /api) with a Next.js 14 frontend proxied same-origin via rewrites (no browser CORS).",
       "Implemented spatial search on PostgreSQL 16 + PostGIS using raw parameterized SQL: radius search (ST_DWithin) and nearest-transit distance (geography 4326).",
@@ -489,16 +489,16 @@ export const navItemsI18n: { label: I18n; href: string }[] = [
 /** ประโยคเปิด/ปิดการขาย */
 export const pitch = {
   servicesIntro: t(
-    "I build backends, web apps, and cloud setups for your business — from first line of code to live in production. Small jobs welcome.",
-    "รับพัฒนาระบบหลังบ้าน เว็บแอป และวางระบบบนคลาวด์ให้ธุรกิจของคุณ ตั้งแต่เริ่มจนขึ้นใช้งานจริง งานเล็กก็รับ"
+    "Backend development that works in practice — fixing API issues, building custom REST APIs, and setting up maintainable backend foundations with NestJS, TypeScript, and PostgreSQL. Starting prices apply to small, well-defined tasks; the final quote depends on scope and complexity.",
+    "ระบบหลังบ้านที่ใช้งานได้จริง — แก้ปัญหา API, พัฒนา REST API ตามความต้องการ และวางรากฐานหลังบ้านที่ดูแลต่อได้ ด้วย NestJS, TypeScript และ PostgreSQL ราคาเริ่มต้นใช้กับงานเล็กที่กำหนดขอบเขตชัด ราคาจริงขึ้นกับขอบเขตและความซับซ้อน"
   ),
   valueIntro: t(
-    "Not just code that compiles — working systems you actually understand, documented and ready to grow with you.",
-    "ไม่ใช่แค่โค้ดที่รันได้ แต่เป็นระบบที่ใช้งานจริง มีเอกสาร คุณเข้าใจมันได้ และต่อยอดได้"
+    "Clear scope and pricing before we start, maintainable code with appropriate documentation, and a clean handover you can build on.",
+    "ตกลงขอบเขตและราคาชัดเจนก่อนเริ่ม เขียนโค้ดให้ดูแลต่อได้พร้อมเอกสารตามสมควร และส่งมอบให้คุณต่อยอดเองได้"
   ),
   contactIntro: t(
-    "Tell me what you want to build or the problem you need solved. I'll scope it and quote you for free — no commitment.",
-    "เล่าสิ่งที่อยากทำหรือปัญหาที่อยากแก้มาได้เลย ประเมินงานและเสนอราคาให้ฟรี ไม่มีข้อผูกมัด"
+    "Describe your backend problem or the API you need, and I'll reply with a scope and a quote. The final price depends on requirements, complexity, integrations, and deliverables.",
+    "เล่าปัญหาหลังบ้านหรือ API ที่อยากได้มา เดี๋ยวผมตอบกลับพร้อมขอบเขตงานและใบเสนอราคา ราคาจริงขึ้นกับความต้องการ ความซับซ้อน การเชื่อมต่อ และสิ่งที่ต้องส่งมอบ"
   ),
 } as const
 
@@ -514,62 +514,62 @@ export type Service = {
 
 export const services: Service[] = [
   {
-    title: "Small Fixes & Scripts",
+    title: "API & Backend Fixes",
     description: t(
-      "Quick jobs: fix a bug, tweak a feature, write an automation script, set up an API connection. Great for a first, low-risk job together.",
-      "งานด่วนชิ้นเล็ก: แก้บั๊ก ปรับฟีเจอร์ เขียนสคริปต์อัตโนมัติ ต่อ API เหมาะกับลองจ้างครั้งแรกแบบไม่เสี่ยง"
+      "Troubleshoot and fix existing APIs and backend issues, including CRUD operations, validation, error handling, and database connectivity.",
+      "ตรวจและแก้ปัญหา API และระบบหลังบ้านที่มีอยู่ ครอบคลุม CRUD, การตรวจสอบข้อมูล, การจัดการ error และการเชื่อมต่อฐานข้อมูล"
     ),
     includes: [
-      t("Bug fixes & small features", "แก้บั๊ก / เพิ่มฟีเจอร์เล็ก ๆ"),
-      t("Automation scripts", "สคริปต์งานอัตโนมัติ"),
-      t("Connect to an external API", "เชื่อมต่อ API ภายนอก"),
-      t("Fast turnaround", "ส่งงานไว"),
+      t("Fixes for agreed bugs or backend issues", "แก้บั๊ก/ปัญหาหลังบ้านตามที่ตกลงไว้"),
+      t("Code changes within the agreed scope", "แก้โค้ดภายในขอบเขตที่ตกลงกัน"),
+      t("Basic verification and testing", "ตรวจสอบและทดสอบเบื้องต้น"),
+      t("A short explanation of the changes", "สรุปสั้น ๆ ว่าแก้อะไรไปบ้าง"),
     ],
-    price: t("from ฿100", "เริ่มต้น ฿100"),
-    badge: t("Budget-friendly", "งบน้อยก็ได้"),
+    price: t("from ฿500", "เริ่มต้น ฿500"),
+    badge: t("Small tasks only", "เฉพาะงานเล็ก"),
   },
   {
-    title: "REST API & Backend",
+    title: "Custom REST API Development",
     description: t(
-      "A backend for your app or website — secure, documented, and built to handle real users.",
-      "ระบบหลังบ้านให้เว็บหรือแอปของคุณ ปลอดภัย มีเอกสาร รองรับผู้ใช้จริง"
+      "Build custom REST APIs for web applications using NestJS, TypeScript, and PostgreSQL, with maintainable code and clear documentation.",
+      "พัฒนา REST API ตามความต้องการสำหรับเว็บแอป ด้วย NestJS, TypeScript และ PostgreSQL เขียนให้ดูแลต่อได้ พร้อมเอกสารชัดเจน"
     ),
     includes: [
-      t("API design + Swagger docs", "ออกแบบ API + เอกสาร Swagger"),
-      t("Login & user roles (JWT, OAuth)", "ระบบล็อกอิน / สิทธิ์ผู้ใช้ (JWT, OAuth)"),
-      t("Database (PostgreSQL / MySQL / MongoDB)", "ฐานข้อมูล (PostgreSQL / MySQL / MongoDB)"),
-      t("Tests so things don't break", "เขียนเทสต์กันระบบพัง"),
+      t("API endpoints and business logic", "API endpoints และ business logic"),
+      t("Database entities and integration", "โครงสร้างฐานข้อมูลและการเชื่อมต่อ"),
+      t("JWT auth & RBAC, when in scope", "JWT auth และสิทธิ์ผู้ใช้ (RBAC) เมื่ออยู่ในขอบเขต"),
+      t("Swagger/OpenAPI docs, tests & setup notes", "เอกสาร Swagger/OpenAPI, เทสต์ และวิธีติดตั้ง"),
     ],
-    price: t("from ฿2,500", "เริ่มต้น ฿2,500"),
+    price: t("from ฿3,000", "เริ่มต้น ฿3,000"),
     badge: t("Popular", "ยอดนิยม"),
   },
   {
-    title: "Full-stack Web App",
+    title: "Backend Architecture & Starter Kit",
     description: t(
-      "A complete web app, front to back — booking systems, dashboards, internal tools, shop management.",
-      "เว็บแอปครบวงจรหน้าบ้านถึงหลังบ้าน เช่น ระบบจอง แดชบอร์ด ระบบภายในองค์กร ระบบจัดการร้าน"
+      "Establish a structured backend foundation with clear module boundaries, database configuration, environment management, and maintainable practices.",
+      "วางรากฐานระบบหลังบ้านให้เป็นระเบียบ แบ่งโมดูลชัดเจน ตั้งค่าฐานข้อมูลและ environment พร้อมแนวทางที่ดูแลต่อได้"
     ),
     includes: [
-      t("Fast, mobile-friendly Next.js / React UI", "หน้าเว็บ Next.js / React เร็ว รองรับมือถือ"),
-      t("Full backend + database", "ระบบหลังบ้าน + ฐานข้อมูลครบ"),
-      t("Admin dashboard", "แดชบอร์ดผู้ดูแลระบบ"),
-      t("Deployed and live", "ดีพลอยขึ้นใช้งานจริง"),
+      t("Backend project structure", "โครงสร้างโปรเจกต์หลังบ้าน"),
+      t("Module and service organization", "การจัดระเบียบโมดูลและ service"),
+      t("Database and environment configuration", "ตั้งค่าฐานข้อมูลและ environment"),
+      t("Error-handling conventions & docs", "แนวทางจัดการ error และเอกสารตั้งค่า"),
     ],
-    price: t("from ฿6,000", "เริ่มต้น ฿6,000"),
+    price: t("from ฿5,000", "เริ่มต้น ฿5,000"),
   },
   {
-    title: "Cloud, AI & Extras",
+    title: "Full-stack, Cloud & AI (secondary)",
     description: t(
-      "AWS deployment, CI/CD, or adding AI features like a chat assistant or smart search to your system.",
-      "วางระบบขึ้น AWS, ทำ CI/CD หรือเพิ่มฟีเจอร์ AI เช่น ผู้ช่วยแชต / ค้นหาอัจฉริยะ ให้ระบบของคุณ"
+      "Secondary capabilities when a project needs them: full-stack web apps (Next.js/React), AWS deployment and Docker, or OpenAI/LLM integration. Quoted per scope.",
+      "ความสามารถเสริมเมื่องานต้องใช้: เว็บแอปฟูลสแตก (Next.js/React), ดีพลอยบน AWS และ Docker หรือเชื่อม OpenAI/LLM เสนอราคาตามขอบเขตงาน"
     ),
     includes: [
-      t("AWS setup (EC2, S3, RDS, IAM)", "ตั้งค่า AWS (EC2, S3, RDS, IAM)"),
-      t("Docker + auto deployment", "Docker + ดีพลอยอัตโนมัติ"),
-      t("OpenAI / LLM integration, RAG", "เชื่อม OpenAI / LLM, ระบบ RAG"),
-      t("Domain, SSL, security", "โดเมน, SSL, ความปลอดภัย"),
+      t("Full-stack web apps (Next.js / React)", "เว็บแอปฟูลสแตก (Next.js / React)"),
+      t("AWS deployment, Docker, CI/CD", "ดีพลอย AWS, Docker, CI/CD"),
+      t("OpenAI / LLM integration", "เชื่อม OpenAI / LLM"),
+      t("Scoped and quoted per request", "ประเมินและเสนอราคาตามงาน"),
     ],
-    price: t("from ฿3,000", "เริ่มต้น ฿3,000"),
+    price: t("Quote on request", "ขอใบเสนอราคา"),
   },
 ]
 
@@ -578,31 +578,31 @@ export type ValuePoint = { title: I18n; body: I18n }
 /** จุดขาย — "ทำไมต้องจ้างผม" เน้นสิ่งที่ลูกค้าได้ */
 export const valuePoints: ValuePoint[] = [
   {
-    title: t("Clear communication", "สื่อสารรู้เรื่อง"),
+    title: t("Scope agreed upfront", "ตกลงขอบเขตก่อนเริ่ม"),
     body: t(
-      "I explain the technical stuff in plain language and keep you updated — no disappearing.",
-      "อธิบายเรื่องเทคนิคเป็นภาษาคนเข้าใจง่าย อัปเดตสม่ำเสมอ ไม่หายเงียบ"
+      "Clear scope, pricing, and deliverables agreed in writing before any development starts.",
+      "ตกลงขอบเขต ราคา และสิ่งที่ต้องส่งมอบเป็นลายลักษณ์อักษร ก่อนเริ่มพัฒนา"
     ),
   },
   {
-    title: t("Real delivery", "ส่งมอบของจริง"),
+    title: t("Maintainable code", "โค้ดที่ดูแลต่อได้"),
     body: t(
-      "Working, documented, tested systems handed over with a guide — not code that won't run.",
-      "ระบบที่ใช้งานได้จริง มีเอกสาร มีเทสต์ ส่งมอบพร้อมคู่มือ ไม่ใช่โค้ดที่รันไม่ได้"
+      "Readable, structured code with documentation appropriate to the scope, so it stays easy to maintain.",
+      "โค้ดอ่านง่าย มีโครงสร้าง พร้อมเอกสารตามขอบเขตงาน ให้ดูแลต่อได้สะดวก"
     ),
   },
   {
-    title: t("Fair pricing", "ราคาเข้าถึงได้"),
+    title: t("Tested & transparent", "ทดสอบ & โปร่งใส"),
     body: t(
-      "Jobs from ฿100 to ฿10,000. Small budget? Still welcome. You pay for what the job needs.",
-      "รับงานตั้งแต่ ฿100 ถึง ฿10,000 งบน้อยก็จ้างได้ จ่ายตามเนื้องานจริง"
+      "Testing appropriate to the agreed scope, with transparent progress updates as the work moves.",
+      "ทดสอบตามขอบเขตที่ตกลงกัน พร้อมอัปเดตความคืบหน้าอย่างโปร่งใสระหว่างทำงาน"
     ),
   },
   {
-    title: t("On time, transparent", "ตรงเวลา โปร่งใส"),
+    title: t("Clear handover", "ส่งมอบชัดเจน"),
     body: t(
-      "Scope and price agreed in writing before we start. No surprise charges along the way.",
-      "ตกลงขอบเขตและราคาชัดเจนก่อนเริ่ม ไม่มีค่าใช้จ่ายงอกระหว่างทาง"
+      "Source code and relevant documentation handed over with clear setup and usage instructions.",
+      "ส่งมอบซอร์สโค้ดและเอกสารที่เกี่ยวข้อง พร้อมวิธีติดตั้งและใช้งานที่ชัดเจน"
     ),
   },
 ]
@@ -613,43 +613,43 @@ export type ProcessStep = { step: string; title: I18n; body: I18n }
 export const processSteps: ProcessStep[] = [
   {
     step: "01",
-    title: t("Talk", "คุยโจทย์"),
+    title: t("Discuss", "คุยโจทย์"),
     body: t(
-      "Tell me what you need. We agree on scope, goals, and budget together.",
-      "เล่าสิ่งที่อยากได้มา เราคุยขอบเขต เป้าหมาย และงบประมาณร่วมกัน"
+      "We discuss your requirements and the technical problem you need solved.",
+      "คุยความต้องการและปัญหาทางเทคนิคที่คุณอยากแก้"
     ),
   },
   {
     step: "02",
-    title: t("Quote", "เสนอราคา"),
+    title: t("Confirm scope", "ยืนยันขอบเขต"),
     body: t(
-      "I send scope, price, and timeline in writing — clear before any work starts.",
-      "สรุปขอบเขต ราคา และเวลาเป็นลายลักษณ์อักษร ชัดเจนก่อนเริ่มงาน"
+      "Confirm scope, pricing, deliverables, and acceptance criteria in writing.",
+      "ยืนยันขอบเขต ราคา สิ่งที่ต้องส่งมอบ และเกณฑ์ตรวจรับ เป็นลายลักษณ์อักษร"
     ),
   },
   {
     step: "03",
-    title: t("Build", "ลงมือทำ"),
+    title: t("Develop & verify", "พัฒนา & ตรวจสอบ"),
     body: t(
-      "I build with regular progress updates, adjusting to your feedback as we go.",
-      "พัฒนาพร้อมอัปเดตความคืบหน้าเป็นระยะ ปรับแก้ตามฟีดแบ็กได้"
+      "Develop and verify the agreed solution, with progress updates as we go.",
+      "พัฒนาและตรวจสอบงานตามที่ตกลง พร้อมอัปเดตความคืบหน้าระหว่างทาง"
     ),
   },
   {
     step: "04",
-    title: t("Deliver & support", "ส่งมอบ & ดูแล"),
+    title: t("Deliver & hand over", "ส่งมอบ & แฮนด์โอเวอร์"),
     body: t(
-      "Handover with docs and a usage guide, plus a support window to fix bugs.",
-      "ส่งมอบพร้อมเอกสารและวิธีใช้ มีช่วงดูแลหลังส่งมอบ แก้บั๊กให้"
+      "Deliver source code and relevant documentation, then complete the agreed handover.",
+      "ส่งมอบซอร์สโค้ดและเอกสารที่เกี่ยวข้อง แล้วทำแฮนด์โอเวอร์ตามที่ตกลง"
     ),
   },
 ]
 
 /** หัวข้อใหญ่ของแต่ละ section: title คงอังกฤษให้ดูโหด, kicker สองภาษา */
 export const saleHeadings = {
-  services: { kicker: t("What I do", "บริการของผม"), title: "Services" },
-  value: { kicker: t("Why hire me", "ทำไมต้องจ้างผม"), title: "Why me" },
+  services: { kicker: t("Backend services", "บริการด้าน Backend"), title: "Services" },
+  value: { kicker: t("How I work", "วิธีการทำงาน"), title: "Why me" },
   process: { kicker: t("How it works", "ขั้นตอนการทำงาน"), title: "Process" },
-  work: { kicker: t("Work I've shipped", "ผลงานที่ส่งมอบแล้ว"), title: "Work" },
-  contact: { kicker: t("Ready to start", "พร้อมเริ่มงาน"), title: "Let's work" },
+  work: { kicker: t("Personal projects", "โปรเจกต์ส่วนตัว"), title: "Work" },
+  contact: { kicker: t("Get a quote", "ขอใบเสนอราคา"), title: "Let's work" },
 } as const

@@ -15,42 +15,42 @@ export function SiteHero() {
 
   return (
     <MascotPortfolioHero
-      discipline={th ? "เว็บ & คลาวด์" : "Backend & Cloud"}
-      tagline={th ? "รับงานฟรีแลนซ์" : "Freelance for hire"}
+      discipline={th ? "นักพัฒนา Backend" : "Backend Developer"}
+      tagline={th ? "ระบบหลังบ้านที่ใช้งานได้จริง" : "Backend that works in practice"}
       collection={th ? ["ผลงาน", "ที่เลือก"] : ["Selected", "Works"]}
       reel={
         th
-          ? ["รับงาน @ 2026", "เว็บ & คลาวด์"]
-          : ["Open for work @ 2026", "Backend & Cloud"]
+          ? ["รับงาน @ 2026", "NestJS · TypeScript · PostgreSQL"]
+          : ["Open for work @ 2026", "NestJS · TypeScript · PostgreSQL"]
       }
       initials="BE"
       badge={th ? "จ้างเลย" : "Hire me"}
-      line2={th ? "Freelance" : "Backend"}
-      line3={th ? "Web" : "Cloud"}
-      word="Dev"
+      line2={th ? "Backend" : "Backend"}
+      line3={th ? "REST" : "REST"}
+      word="APIs"
       accent="#e5484d"
-      verticalTag={th ? "รับจ้าง" : "Freelance"}
+      verticalTag={th ? "หลังบ้าน" : "Backend"}
       seekingLabel={th ? "รับงาน*" : "Seeking*"}
-      seeking={th ? "จ้างผมเลย" : "Hire me"}
-      href="#contact"
+      seeking={th ? "ดูบริการ" : "Explore services"}
+      href="#services"
       services={
         th
-          ? ["REST APIs", "เว็บแอป", "AWS cloud", "AI"]
-          : ["REST APIs", "Web apps", "AWS cloud", "AI"]
+          ? ["API fixes", "Custom REST APIs", "Backend architecture", "NestJS"]
+          : ["API fixes", "Custom REST APIs", "Backend architecture", "NestJS"]
       }
       greetings={
         th
           ? [
               "สวัสดีครับ!",
-              "มีโปรเจกต์อยากทำไหม?",
-              "รับงานฟรีแลนซ์อยู่นะ",
+              "มีปัญหา API หรือ backend อยู่ไหม?",
+              "รับแก้ API และพัฒนา REST API",
               "เลื่อนลงไปดูบริการได้เลย",
             ]
           : [
               "Hi there!",
-              "Got a project in mind?",
-              "I'm open for freelance work.",
-              "Scroll down to see what I do.",
+              "Got an API or backend problem?",
+              "I fix APIs and build REST backends.",
+              "Scroll down to explore services.",
             ]
       }
     />

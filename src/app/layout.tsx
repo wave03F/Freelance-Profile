@@ -21,23 +21,23 @@ const archivoBlack = Archivo_Black({
 });
 
 export const metadata: Metadata = {
-  title: "Freelance jobs",
+  title: "Freelance Backend Developer — NestJS, TypeScript, PostgreSQL",
   description:
-    "Freelance Backend & Cloud Developer. REST APIs, databases, AWS cloud. Available for hire — view projects, skills, and experience.",
+    "Freelance backend developer specializing in NestJS, TypeScript, PostgreSQL, REST API development, backend troubleshooting, and maintainable backend architecture.",
   keywords: [
-    "freelance",
-    "backend developer",
-    "cloud developer",
+    "freelance backend developer",
     "NestJS",
-    "AWS",
-    "REST API",
-    "hire me",
-    "portfolio",
+    "TypeScript",
+    "PostgreSQL",
+    "REST API development",
+    "backend troubleshooting",
+    "API fixes",
+    "backend architecture",
   ],
   openGraph: {
-    title: "Backend & Cloud Developer — Freelance Portfolio",
+    title: "Freelance Backend Developer — NestJS, TypeScript, PostgreSQL",
     description:
-      "Freelance Backend & Cloud Developer available for hire. REST APIs, databases, AWS cloud.",
+      "REST API development, backend troubleshooting, and maintainable backend architecture with NestJS, TypeScript, and PostgreSQL.",
     type: "website",
   },
 };
